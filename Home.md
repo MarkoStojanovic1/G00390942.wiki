@@ -5,3 +5,11 @@ This is a Weather application app!
 ![image](https://user-images.githubusercontent.com/98284933/167272643-35a9e2dd-4e3b-43ae-9083-c7d5be148215.png)
 
 
+This is how the home page on the app looks like and it provides data for the city, time, weather, precipitation and the degrees. This information is hard coded due to it causing a error when putting in the dynamic data so I have decided to keep the hard coded information.
+
+Bellow you can see there is 3 different tab sections which lead to calendar, location and status.
+
+ This is how the calendar page looks like 
+![image](https://user-images.githubusercontent.com/98284933/167272937-76e43beb-dfc0-4266-851c-0a778f4b65c6.png)
+
+
