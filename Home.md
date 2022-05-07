@@ -15,5 +15,9 @@ Bellow you can see there is 3 different tab sections which lead to calendar, loc
 I have also included a location page which shows the longitude as well and latitude using a geolocation plugin from ionic.
 ![image](https://user-images.githubusercontent.com/98284933/167272991-f93e1021-e0e6-4ccb-9255-fe815d2d5cc0.png)
 
+Lastly I have included a status page which lets the user choose their status. This stores data when the save button is clicked.
+![image](https://user-images.githubusercontent.com/98284933/167273019-77f07415-9213-44cc-b481-d69b0970ea8c.png)
+
+
 
 
